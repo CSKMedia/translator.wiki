@@ -1,5 +1,3 @@
-# Rövarspråket-översättare. 
-
 En enkel översättningsapplikation för att översätta till och från rövarspråket. 
 
 ## Installera och kör
